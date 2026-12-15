@@ -1,0 +1,15 @@
+set dna = "ATGCCCGGTTAA"
+
+gc_content(dna)
+
+transcribe(dna)
+
+reverse_complement(dna)
+
+hydrogen_bonds(dna)
+
+set mrna = transcribe(dna)
+
+translate(mrna)
+
+ls
